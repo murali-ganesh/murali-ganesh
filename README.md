@@ -43,10 +43,10 @@
 ## Footer & GitHub Activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=murali-ganesh&show_icons=true&theme=tokyonight" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=murali-ganesh&layout=compact&theme=tokyonight" alt="Top Languages" />
+  <img src="https://github-stats-extended.vercel.app/api?username=murali-ganesh&show_icons=true&theme=tokyonight" alt="GitHub Stats" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=murali-ganesh&layout=compact&theme=tokyonight" alt="Top Languages" />
 </p>
 
 <p align="center">
-  Thanks for visiting · Feel free to reach out via email or LinkedIn.
+  Thanks for visiting · Feel free to reach out via <a href="mailto:ganesh00116@gmail.com">email</a> or <a href="https://www.linkedin.com/in/murali-ganesh-k-devops">LinkedIn</a>.
 </p>
