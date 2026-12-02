@@ -36,7 +36,7 @@
 | Project | Focus | Notes |
 | :--- | :--- | :--- |
 | [Project One](https://github.com/murali-ganesh/DevOps_Projects/tree/main/Project-1)) | Docker | a small set of golden base images that application teams build plus the promotion SOP that moves an image from dev → staging → prod without rebuilding it. |
-| [Project Two](https://github.com/YOUR_USERNAME/project-two) | Monitoring / Cloud | Short one-line summary of what it solves. |
+| [Project Two](https://github.com/YOUR_USERNAME/project-two) | Monitoring / Cloud | .. |
 
 ---
 
